@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/EditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nazwa klienta"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="16dp" />
+
+    <RadioGroup
+        android:id="@+id/Size"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/rbSmall"
+            android:layout_width="95dp"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Mała" />
+
+        <RadioButton
+            android:id="@+id/rbMedium"
+            android:layout_width="99dp"
+            android:layout_height="wrap_content"
+            android:text="Średnia" />
+
+        <RadioButton
+            android:id="@+id/rbLarge"
+            android:layout_width="96dp"
+            android:layout_height="wrap_content"
+            android:text="Duża" />
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/Cheese"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dodatkowy ser"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/butt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Przejdź do podsumowania" />
+
+</LinearLayout>
